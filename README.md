@@ -2,7 +2,7 @@
 
 > ⚠️ **Внимание:** Из-за нехватки времени я больше не планирую обновлять и поддерживать эту интеграцию.
 >
-> В качестве альтернативы рассмотрите [интеграцию «Электронный город»](https://github.com/gentslava/elektronny-gorod/tree/master).
+> В качестве альтернативы рассмотрите [интеграцию «Дом.ру и Электронный город»](https://github.com/gentslava/domru-elektronny-gorod).
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
 [![GitHub Release](https://img.shields.io/github/release/lolmaxlevel/domru-ha.svg)](https://github.com/lolmaxlevel/domru-ha/releases)
